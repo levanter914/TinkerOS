@@ -20,15 +20,14 @@ make
 ./tinkeros [scheduler]
 ````
 
-# scheduler options:
-# rr   - Round Robin
-# fcfs - First Come First Serve
-# sjf  - Shortest Job First
-# pri  - Priority Scheduling
+### scheduler options:
+* rr   - Round Robin
+* fcfs - First Come First Serve
+* sjf  - Shortest Job First
+* pri  - Priority Scheduling
 
 
 ## Controls during simulation
-
 * `q` - Quit
 * `p` - Pause/Resume
 * `s` - Step (when paused)
