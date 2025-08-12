@@ -1,0 +1,31 @@
+# Build folder
+/build/
+
+# CMake files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Temporary files
+*.log
+*.tmp
+*.obj
+*.o
+
+# IDE specific (for VSCode, CLion, etc.)
+.vscode/
+.idea/
+
+# Mac OS
+.DS_Store
+
+# Compiled libraries
+*.a
+*.so
+*.dylib
